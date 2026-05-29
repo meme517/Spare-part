@@ -1,0 +1,41 @@
+{
+  "name": "tetero_nsanze_arnold_national_exam_2025",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "nodemon backend/server.js",
+    "build": "vite build frontend",
+    "preview": "vite preview",
+    "clean": "node -e \"require('fs').rmSync('frontend/dist', {recursive: true, force: true})\"",
+    "lint": "echo 'No linting required'",
+    "start": "node backend/server.js"
+  },
+  "dependencies": {
+    "@google/genai": "^1.29.0",
+    "@tailwindcss/vite": "^4.1.14",
+    "@vitejs/plugin-react": "^5.0.4",
+    "axios": "^1.15.2",
+    "bcryptjs": "^3.0.3",
+    "cors": "^2.8.6",
+    "dotenv": "^17.2.3",
+    "express": "^4.21.2",
+    "express-session": "^1.19.0",
+    "jsonwebtoken": "^9.0.3",
+    "lucide-react": "^0.546.0",
+    "mongodb-memory-server": "^11.0.1",
+    "mongoose": "^9.5.0",
+    "motion": "^12.23.24",
+    "nodemon": "^3.1.14",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "react-router-dom": "^7.14.2",
+    "vite": "^6.2.0"
+  },
+  "devDependencies": {
+    "@types/express": "^4.17.21",
+    "@types/node": "^22.14.0",
+    "autoprefixer": "^10.4.21",
+    "vite": "^6.2.0"
+  }
+}
